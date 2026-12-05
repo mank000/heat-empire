@@ -1,5 +1,13 @@
 # Империя тепла
 
+## Engineering overview (English)
+
+Django catalog application with editable product and contact data, quote requests, Telegram administration and Docker configuration. This repository is a code sample; no live deployment is promised.
+
+**Review:** [catalog and Telegram models](heat_empire/models.py), [catalog tests](heat_empire/test_catalog.py), [bot tests](heat_empire/test_telegram_bot.py).
+
+---
+
 Адаптивный лендинг на Django 5.2, HTML и CSS. Макеты главной в Figma: [1440 px](https://www.figma.com/design/bbgufdPCw8sVnFvTucYKmh/?node-id=4232-3293), [768 px](https://www.figma.com/design/bbgufdPCw8sVnFvTucYKmh/?node-id=4238-655) и [368 px](https://www.figma.com/design/bbgufdPCw8sVnFvTucYKmh/?node-id=4240-1694).
 
 ## Запуск через Docker
